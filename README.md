@@ -1,4 +1,4 @@
-# 몽글 캘린더
+# 몽글이
 
 ![몽글이, 다크 몽글이, 작업반장 몽글이](images/hero.png)
 
@@ -43,20 +43,22 @@
 Windows 10 또는 11(64비트)이 필요합니다.
 
 1. [.NET 10 데스크톱 런타임](https://dotnet.microsoft.com/download/dotnet/10.0)(x64)을 설치합니다.
-2. [최신 릴리즈](../../releases/latest)에서 `MonggleCalendar`로 시작하는 zip 파일을 받아 원하는 폴더에 풉니다.
-3. `MonggleCalendar.exe`를 실행합니다.
+2. [최신 릴리즈](../../releases/latest)에서 `Monggle`로 시작하는 zip 파일을 받아 원하는 폴더에 풉니다.
+3. `Monggle.exe`를 실행합니다.
 
 몽글이를 누르면 달력이, 오른쪽 클릭하면 메뉴가 나옵니다.
 
 서명하지 않은 프로그램이라 처음 실행할 때 Windows가 경고할 수 있습니다. 받은 파일이 맞는지는 릴리즈 페이지에 있는 SHA-256 값과 비교해 확인할 수 있습니다.
 
 ```powershell
-Get-FileHash .\MonggleCalendar-1.2.0-win-x64.zip
+Get-FileHash .\Monggle-1.3.0-win-x64.zip
 ```
 
 ## 새 버전으로 바꾸기
 
 위젯을 종료하고 새 zip 파일의 내용을 같은 폴더에 덮어씁니다. 일정과 설정은 `data` 폴더에 그대로 남습니다.
+
+1.2.0까지는 이름이 "몽글 캘린더"(`MonggleCalendar.exe`)였습니다. 그 버전에서 바꿀 때는 덮어쓴 뒤 `Monggle.exe`를 실행하고, 이름이 `MonggleCalendar`로 시작하는 예전 파일은 지워도 됩니다. **Windows 시작할 때 실행**은 저절로 옮겨지고, 직접 만든 바로 가기는 다시 만들어야 합니다.
 
 ## 지우기
 
